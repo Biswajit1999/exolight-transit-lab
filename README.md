@@ -589,3 +589,7 @@ python scripts/render_evidence_page.py
 python scripts/profile_evidence_tables.py
 python scripts/render_table_profiles.py
 ```
+
+### HD 189733 b depth-window diagnostic
+
+The [depth-window audit](results/validation/hd189733-depth-window-audit.json) compares median flux within several fractions of the nominal half-duration to a fixed out-of-transit sideband in the retained TESS-derived phase curve. Median depth varies from about 20,193 ppm in the narrowest central window to 18,835 ppm across the nominal transit window. Individual uncertainties are missing in the selected bins, so no formal depth error or radius fit is claimed. Run `node scripts/audit_hd189733_depth_windows.js`.
