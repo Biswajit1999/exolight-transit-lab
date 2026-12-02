@@ -1,0 +1,64 @@
+{
+  "source": "data/lightcurves/hd-189733-b.json",
+  "planet": "HD 189733 b",
+  "processing": "merged JSON cleaned: OOT polynomial detrend, robust normalisation, adaptive transit-window crop, median binning",
+  "period_days": 2.21857567,
+  "nominal_half_duration_phase": 0.01712211619839258,
+  "sideband_absolute_phase": [
+    0.02568317429758887,
+    0.05136634859517774
+  ],
+  "baseline": {
+    "n": 258,
+    "median": 1.00010621,
+    "mad": 0.00019762999999994868,
+    "valid_error_count": 0
+  },
+  "left": {
+    "n": 129,
+    "median": 0.9999548,
+    "mad": 0.00018607000000003815,
+    "valid_error_count": 0
+  },
+  "right": {
+    "n": 129,
+    "median": 1.00020748,
+    "mad": 0.00018684000000002143,
+    "valid_error_count": 0
+  },
+  "depths": [
+    {
+      "fraction_of_nominal_half_duration": 0.35,
+      "n": 40,
+      "median": 0.9799111300000001,
+      "mad": 0.00024045499999991726,
+      "valid_error_count": 0,
+      "median_depth_ppm": 20192.935308340875
+    },
+    {
+      "fraction_of_nominal_half_duration": 0.5,
+      "n": 66,
+      "median": 0.9799535399999999,
+      "mad": 0.00027601500000012935,
+      "valid_error_count": 0,
+      "median_depth_ppm": 20150.529812228757
+    },
+    {
+      "fraction_of_nominal_half_duration": 0.75,
+      "n": 108,
+      "median": 0.9803781250000001,
+      "mad": 0.0005799450000000816,
+      "valid_error_count": 0,
+      "median_depth_ppm": 19725.989902612317
+    },
+    {
+      "fraction_of_nominal_half_duration": 1,
+      "n": 152,
+      "median": 0.9812695300000001,
+      "mad": 0.0015027500000000527,
+      "valid_error_count": 0,
+      "median_depth_ppm": 18834.6795686829
+    }
+  ],
+  "scope": "Descriptive median depth of retained phase-folded, detrended and binned flux; not a transit model fit. MAD is dispersion, not depth uncertainty; missing errors, correlated samples, dilution and limb darkening prevent a formal radius or significance estimate."
+}
