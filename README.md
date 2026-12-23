@@ -203,6 +203,22 @@ or Kepler completeness estimates.
 
 ---
 
+## Interpretation of the correlated-noise experiment
+
+The existing seeded injection–recovery experiment provides a quantitative test of whether apparently precise transit measurements remain reliable under time-correlated noise.
+
+| Derived comparison | Result |
+|---|---:|
+| Naive coverage loss, white to correlated noise | 39.4 percentage points |
+| Event-cluster coverage improvement over naive correlated case | 38.3 percentage points |
+| Naive noncoverage under correlation | 45.1% |
+| Event-cluster noncoverage under correlation | 6.8% |
+| Noncoverage reduction relative to naive correlated case | 84.9% |
+
+These are arithmetic comparisons of the committed simulation results, not new observational detection rates. The experiment demonstrates why a visually convincing transit model cannot replace uncertainty calibration.
+
+**Scientific skills demonstrated:** numerical occultation modelling, limb darkening, finite-exposure integration, correlated-noise simulation, coverage calibration and separation of observed data from hypotheses.
+
 ## Interface overview
 
 ### Target archive
